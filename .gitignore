@@ -1,0 +1,14 @@
+sslenv/
+galaxy_data/
+__pycache__/
+
+# Generated outputs and logs
+output_*/
+logs_*/
+*.err
+*.out
+*.pth
+
+# Generated figures
+figure_scripts/figures/*.jpg
+figure_scripts/figures/*.png
