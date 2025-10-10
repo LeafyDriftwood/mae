@@ -6,7 +6,7 @@ Hello! This repository implements Masked Autoencoder (MAE) for self-supervised l
 
 ### 1. Clone Repository
 ```bash
-git clone <your-repo-url>
+git clone [https://github.com/LeafyDriftwood/mae.git](https://github.com/LeafyDriftwood/mae.git)
 cd mae
 ```
 
@@ -26,6 +26,7 @@ pip install -r requirements.txt
 ```bash
 python load_data.py
 ```
+This should load all data from HuggingFace and produce train/val splits and sub-divide folders into classes. 
 
 ### 4. Run Experiments
 
@@ -70,8 +71,8 @@ Generated plots will be saved in `figure_scripts/figures/`
 
 ### Decoder Architecture Analysis
 - **512-dim**: Standard MAE decoder (baseline)
-- **128-dim**: 75% parameter reduction -> Produces highest accuracy
-- **64-dim**: 87% parameter reduction  -> Produces 2nd highest accuracy
+- **128-dim**: Produces highest accuracy
+- **64-dim**: Produces 2nd highest accuracy
   
 
 ## Results
