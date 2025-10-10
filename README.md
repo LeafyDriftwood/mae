@@ -24,7 +24,7 @@ pip install torch torchvision torchaudio --index-url https://download.pytorch.or
 # Install all other dependencies
 pip install timm==0.3.2 pandas matplotlib pillow numpy h5py PyYAML tensorboard datasets dill filelock fsspec huggingface-hub multiprocess pyarrow tqdm
 ```
-### NOTE: Only iff you run into errors when pretraining the model (something like _ARRAY_API not found), also run pip install numpy==1.26.4 to ensure numpy is appropriately updated. 
+#### NOTE: Only if you run into errors when pretraining the model (something like _ARRAY_API not found), also run pip install numpy==1.26.4 to ensure numpy is appropriately updated. 
 #### NOTE: Since I ran all experiments all SLURM, I used Python 3.9.16. I have also provided a requirements.txt file, but please note that running it might produce errors so I recommend the above instructions.
 
 ### 3. Download Dataset
