@@ -6,7 +6,7 @@ Hello! This repository implements Masked Autoencoder (MAE) for self-supervised l
 
 ### 1. Clone Repository
 ```bash
-git clone [https://github.com/LeafyDriftwood/mae.git](https://github.com/LeafyDriftwood/mae.git)
+git clone https://github.com/LeafyDriftwood/mae.git
 cd mae
 ```
 
