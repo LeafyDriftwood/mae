@@ -98,7 +98,7 @@ Key packages (see `requirements.txt` for complete list):
 - h5py for dataset handling
 - Numpy should be less than 2.0 version. 
 
-## NOTE: ALL JOBS WERE RUN ON SLURM!
+## NOTE: All jobs were run on SLURM!
 
 ---
 
